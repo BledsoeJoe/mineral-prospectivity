@@ -13,14 +13,14 @@ export default function About() {
 
         <h2>What this is</h2>
         <p>
-          I built this while preparing an application to KoBold Metals, to get
-          a feel for the data problems behind mineral exploration before
-          claiming I could help with them. It is an end-to-end data system over
-          open USGS data: a staged pipeline that downloads, validates and cleans
-          deposit records, geophysics and geochemistry; a step that joins them
-          onto a common hexagonal grid; a simple model that ranks that grid by
-          copper prospectivity; and a publishing layer that turns each run into
-          versioned files this app, a notebook, or a query engine can read.
+          I built this to get a feel for the data problems behind mineral
+          exploration. It is an end-to-end data system over open USGS
+          data: a staged pipeline that downloads, validates and cleans
+          deposit records, geophysics and geochemistry; a step that
+          joins them onto a common hexagonal grid; a simple model that
+          ranks that grid by copper prospectivity; and a publishing
+          layer that turns each run into versioned files this app, a
+          notebook, or a query engine can read.
         </p>
         <p>
           The model is deliberately the least interesting part. Most of the
@@ -130,7 +130,7 @@ export default function About() {
             on this map.
           </li>
           <li>
-            <b>Not affiliated with KoBold or the USGS.</b> All data is public
+            <b>Not affiliated with the USGS.</b> All data is public
             domain USGS/NRCan open data; all mistakes are mine.
           </li>
         </ul>
